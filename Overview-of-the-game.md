@@ -18,38 +18,38 @@ Being a text-based RPG the user will have to interact with the game via entering
 **Interfaces:**
 The game will have an interface for the following windows:
 
-_Start Menu_
+**_Start Menu_**
 The first screen that the user will see, it will hold the following options:
 - New Game
 - High Score
 - Options
 - End Game
 
-_Character creation screen_
+**_Character creation screen_**
 The second screen the user will see; allowing them to customise their adventure by providing a name for their character and selecting a difficulty. **SIDENOTE:**(difficulty will influence how frequently good and bad events happen)
 Options:
 - Enter character name
 - Enter journey difficulty
 - Go back to main menu
 
-_Welcome screen_
+**_Welcome screen_**
 The first "in-game" screen that the user will encounter. This screen will describe the goal and provide context for the journey.
 Options:
 - Text box with flavor text
 
-_Provisions screen_
+**_Provisions screen_**
 The first of many screens that the user will encounter in-game. This interface will allow a user to see the maximum carry capacity of their ship (in kilograms) and the items which they are allowed to begin the journey with as well as their corresponding weights. Here the user will be able to balance the items necessary to a successful voyage to the first checkpoint.
 Options:
 - Interface showing the list of items to begin the game with (Fuel, Rations, Medicine, Water, Electrical Tape and Engine oil)
 - Main menu
 - Begin Journey (Confirmation screen asking if the user is sure will pop up if this option is chosen)
 
-_Journey screen_
+**_Journey screen_**
 The screen that will show when a journey is in progress. This is the screen that will provide textual feedback to the user of events that occur during the trip. This screen will appear at the beginning of the game and between each checkpoint until the end destination is reached.
 Options:
 - None
 
-_Checkpoint navigation screen_
+**_Checkpoint navigation screen_**
 The screen that will appear when the user successfully arrives at a checkpoint, it will provide a selection of choices which the user can explore before taking the next step in the game.
 Options:
 - History (provides a paragraph of text describing the checkpoint)
@@ -57,28 +57,28 @@ Options:
 - Rest (lengthens the journey but bolsters the health and morale of the player and their crew)
 - Begin Journey (Confirmation screen asking if the user is sure, another screen will pop up reminding the user to visit the store if they have not done so already)
 
-_Success screen_
+**_Success screen_**
 The screen that will appear when the user arrives at Jupiter! A simple text box congratulating the player.
 Options:
 - Score Screen
 - Main Menu
 - Quit
 
-_Failure screen_
+**_Failure screen_**
 The screen that will appear should the user perish before reaching Jupiter. A simple text box describing what caused the user to perish along with a list of options.
 Options:
 - Score Screen
 - Main Menu
 - Quit
 
-_High Score screen_
+**_High Score screen_**
 The last screen that the user will encounter before termination of the current "run". This screen will display the number values and statistics of the player at the end of the game as well as a calculated Final Score.
 Options:
 - Score Board
 - Main Menu
 - Quit
 
-_Score Board screen_
+**_Score Board screen_**
 The last screen the user will see before being returned to the main menu. Shows a list of scores earned by players who have beaten the game.
 Options:
 - Main Menu
