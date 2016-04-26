@@ -49,12 +49,15 @@ Transparent and effective communication between team members, promoting focus an
 Clear and concise communication with the product owner to ensure the project is on the right track with the product owner’s specifications and needs.
 
 Contingency Plans
+
 In the event that deadlines are not being met, the project may be subject to being reduced in size. This could include the elimination of some features or reduction of the size of the adventure or scope of player options etc.
 In the event of conflict between developers’ understanding the project may have to be rolled back and changes re-designed. Due to time constraint the problematic parts of the design may also simply be eliminated to ensure the project is on track.
+
 In the event that the product goal is not met or some function or feature of the game does not meet the product owner’s standards, the changes can be reversed or amended. Otherwise if the changes are not favourable in any way they can be recreated from scratch or the feature can be removed entirely.
 
 Software development process:
-Achieve goals set out inrelease plan
+
+Achieve goals set out in release plan
 
 7. Other project details:
  
