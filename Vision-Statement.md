@@ -7,7 +7,7 @@ The application will be written in Java, the official language for Android devel
 
 Primitive UML Class Diagram:
 
-![img](vspng3.png)
+![img](vspng1.png)
 
 Scope/initial requirements: 
 	
@@ -21,7 +21,7 @@ Arrival at Checkpoint
 Win/Lose Screens
 High Score List
 
-![img](https://github.com/Andrewjanig/JupiterTrail/)
+![img](vspng2.png)
 
 Stakeholders:
 The Developers
@@ -67,4 +67,4 @@ C. Communication plans
 	Trello board, Skype, Facebook, Slack
 D. Escalation procedures
 
- ![img](https://github.com/Andrewjanig/JupiterTrail/)
+![img](vspng3.png)
