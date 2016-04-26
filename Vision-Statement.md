@@ -2,7 +2,8 @@ Project Vision:
 
 Executive Summary
 
-Initial architecture: 
+Initial architecture
+: 
 The application will be written in Java, the official language for Android development, using the Android SDK (http://developer.android.com/sdk/index.html).
 
 Primitive UML Class Diagram:
