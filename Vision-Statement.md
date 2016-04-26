@@ -11,37 +11,37 @@ Primitive UML Class Diagram:
 
 Scope/initial requirements: 
 	
-	Application should have the following functional screens and a way 	to get between them (i.e. playing the game):
-Main Menu
-Options Menu
-Character Creation
-Provisions
-Journey Progress
-Arrival at Checkpoint
-Win/Lose Screens
-High Score List
+Application should have the following functional screens and a way to get between them (i.e. playing the game):
+
+* Main Menu
+* Options Menu
+* Character Creation
+* Provisions
+* Journey Progress
+* Arrival at Checkpoint
+* Win/Lose Screens
+* High Score List
 
 ![img](vspng2.png)
 
 Stakeholders:
-The Developers
-Product Owner
-Tutor
+* The Developers
+* Product Owner
+* Tutor
 
 Release plan:
-Version 0.1 - Base functionality achieved - 1 week duration
-Version 0.2 - Expanded functionality - 1 week duration
-Version 0.3 - Bug fixes and optimization - 1 week duration
-Version 0.4 - Polishing of the product (adding extra functionality and making the game flow better) - 1 week duration
-Version 1.0 - Final revision of the game, all intended features and functionality achieved - 2 week duration 
+* Version 0.1 - Base functionality achieved - 1 week duration
+* Version 0.2 - Expanded functionality - 1 week duration
+* Version 0.3 - Bug fixes and optimization - 1 week duration
+* Version 0.4 - Polishing of the product (adding extra functionality and making the game flow better) - 1 week duration
+* Version 1.0 - Final revision of the game, all intended features and functionality achieved - 2 week duration 
 
 Risks:
-A list of the critical project risks, mitigation strategies, and contingency plans.
 
 Project risks include:
-Deadlines not being met
-Miscommunication between developers
-Product goals not being achieved
+* Deadlines not being met
+* Miscommunication between developers
+* Product goals not being achieved
 	  
      Mitigation strategies for the above risks include:
 Consistent and thorough investigation and enforcement of deadlines and weekly goals or tasks to be completed.
