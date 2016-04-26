@@ -7,7 +7,7 @@ The application will be written in Java, the official language for Android devel
 
 Primitive UML Class Diagram:
 
-![img](https://github.com/Andrewjanig/JupiterTrail/)
+![img](https://github.com/Andrewjanig/JupiterTrail/vspng3.png)
 
 Scope/initial requirements: 
 	
