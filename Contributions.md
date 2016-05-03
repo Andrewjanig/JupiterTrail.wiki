@@ -3,9 +3,9 @@ C.T. (Team Leader)
 
 A.J. (Product Owner)
 * Vision Statement Contribution
-* Product Sumamry
+* Product Summary
 
 S.H. (Team Member)
 * Vision Statement Contribution
-* Put tasks on trello
+* Put tasks on Trello
 * Develop Android code
