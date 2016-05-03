@@ -1,5 +1,8 @@
-C.T.:
+C.T.
 
-A.J.:
+A.J.
 
-S.H.:
+S.H.
+
+* Put tasks on trello
+* Develop Android code
