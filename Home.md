@@ -1,2 +1,2 @@
-![Jupiter Trail Logo]((Images/logo.jpg))
+![Jupiter Trail Logo](Images/logo.jpg)
 Welcome to the JupiterTrail wiki!
