@@ -1,5 +1,6 @@
 C.T. (Team Leader)
 * Vision Statement Contribution
+* Logo
 
 A.J. (Product Owner)
 * Vision Statement Contribution
