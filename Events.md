@@ -31,7 +31,7 @@ There are three types of events for each alignment as shown in the table below:
 
 
 
-## Medical Breakthrough:
+**Medical Breakthrough:**
 * Force of will (Remove all negative status effects from one crew member)
 “Man’s instinct to survive, emboldened by love, is the most powerful driving force in the universe. <Crew member> refuses to die!” (<Crew member> is free of <disease>).
 * Vaccine (Two crew members are immune to all illnesses until the next checkpoint)
@@ -44,7 +44,7 @@ There are three types of events for each alignment as shown in the table below:
 
 
 
-## Ingenuity:
+**Ingenuity:**
 * Hybrid Injection System (HIS) (Improved fuel efficiency, player consumes half as much fuel per cycle)
 “Once before the world became a desolate wasteland, fuel was scarce and man waged war over crude oil. Perhaps this was the discovery that would have saved mankind.” (Fuel efficiency increases! Consume half as much fuel per cycle).
 
