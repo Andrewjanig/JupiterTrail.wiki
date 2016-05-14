@@ -1,4 +1,4 @@
-Introduction
+# **Introduction**
 
 What is an “event” in the context of the Jupiter Trail?
 An event in the Jupiter Trail is quite literally an event that occurs at random during set intervals of each journey between two checkpoints. Events can be one of three alignments: Positive, Neutral or Negative. Positive events grant the player a benefit and increase their chance of completing the journey to the next checkpoint, Neutral events have no impact on the player and are just a means of progressing the player without risk of penalty and finally negative events will hinder the player’s progress by removing resources, afflicting the player with illness etc.
