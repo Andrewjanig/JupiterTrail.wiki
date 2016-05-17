@@ -5,6 +5,8 @@ C.T. (Team Leader)
 A.J. (Product Owner)
 * Vision Statement Contribution
 * Product Summary
+* Event wiki page
+* Game Flow wiki page
 
 S.H. (Team Member)
 * Vision Statement Contribution
