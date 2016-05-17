@@ -18,3 +18,11 @@ Changes to the code will most likely include:
 * The introduction of new unique events.
 * A 'crossroads' screen in which a player will be prompted to choose between certain victory and a risk.
 * Another factor for high score calculation. (Events in the wormhole will act as a score multiplier).
+
+### Implementation of the Caesium investment system
+_Throughout the course of the game the player will generate credits as a product of their voyage. This system will allow players to invest any spare credits (at their own risk) for a greater reward which scales in value that can be claimed at the next checkpoint. The investment bonuses will be voided upon collection and the player will have to accrue investment bonuses again from 0%._
+
+Changes to the code will most likely include:
+* Introduction of a new menu at each checkpoint including the beginning of the game.
+* A display for both the investment bonus (percentage) and the total withdraw-able amount (integer).
+
