@@ -6,7 +6,7 @@ A.J. (Product Owner)
 * Vision Statement Contribution
 * Product Summary
 * Event wiki page
-* Game Flow wiki page
+* Overview of Game Flow wiki page
 
 S.H. (Team Member)
 * Vision Statement Contribution
