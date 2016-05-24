@@ -18,4 +18,5 @@ A.J. (Product Owner)
 S.H. (Team Member)
 * Vision Statement Contribution
 * Put tasks on Trello
-* Develop Android code
+* Design/Write Android code
+* CrewMember Unit tests
