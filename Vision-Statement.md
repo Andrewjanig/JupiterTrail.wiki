@@ -1,6 +1,10 @@
 Project Vision:
 
-Executive Summary
+Executive Summary:
+This reports function is to examine the architecture, requirements, release plan, risks, software development process and other miscellaneous details regarding the development of the “Jupiter Trail” project. Methods for analysing the project and keep track of progress include Trello, Slack and Skype as a means of communication between the product owner and developing team members. 
+
+Development software includes the use of Github (and all associated programs such as GitShell etc.), Microsoft Visual Studio 2015 and Android studio 2.1. The design brief for the project is given by the UML diagram in the document and is expanded upon in the “Scope/initial requirements” section. 
+
 
 Initial architecture
 : 
