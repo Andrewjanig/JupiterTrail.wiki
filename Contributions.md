@@ -8,6 +8,12 @@ A.J. (Product Owner)
 * Product Summary
 * Event wiki page
 * Overview of Game Flow wiki page
+* Created guide on how to download and run the game
+* Completed Unit Test for AddResource functionality (related to the Ship's functionality)
+* Updated Executive Summary onto Vision Statement
+* Created and completed proposed advanced mechanics page, suggesting optional additions to add to the game's complexity.
+* Updated screen templates to include all key screens in Jupiter Trail
+
 
 S.H. (Team Member)
 * Vision Statement Contribution
