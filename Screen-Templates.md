@@ -10,6 +10,10 @@ Options/Difficulty Screen:
 
 ![img](difficulty_screen.png)
 
+Shop Screen:
+
+![img](Shop.png)
+
 Game Over Screen:
 
 ![img](GameOver.png)
