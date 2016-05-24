@@ -5,4 +5,4 @@ Tools:
 
 Practices:
 
-*TDD: http://agiledata.org/essays/tdd.html
+* TDD: http://agiledata.org/essays/tdd.html
