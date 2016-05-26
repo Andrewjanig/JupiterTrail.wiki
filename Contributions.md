@@ -2,6 +2,9 @@ C.T. (Team Leader)
 * Vision Statement Contribution
 * Logo
 * Screen templates wiki page
+* Meeting minutes
+* Meeting agendas
+
 
 A.J. (Product Owner)
 * Vision Statement Contribution
