@@ -1,4 +1,5 @@
 C.T. (Team Leader)
+* Checkpoint screen in Jupiter Trail
 * Vision Statement Contribution
 * Logo
 * Screen templates wiki page
