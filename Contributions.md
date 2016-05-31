@@ -6,6 +6,7 @@ C.T. (Team Leader)
 * Meeting minutes
 * Meeting agendas
 * Created readme file on Github
+* Completed unit test on Ship class which checks the rations/eat function
 
 
 A.J. (Product Owner)
