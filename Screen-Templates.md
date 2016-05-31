@@ -21,4 +21,3 @@ Game Over Screen:
 Victory Screen:
 
 ![img](https://raw.githubusercontent.com/Andrewjanig/JupiterTrail/master/Android/Images/winscreen.JPG)
-* Not yet implemented *
