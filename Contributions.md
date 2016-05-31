@@ -5,6 +5,7 @@ C.T. (Team Leader)
 * Screen templates wiki page
 * Meeting minutes
 * Meeting agendas
+* Created readme file on Github
 
 
 A.J. (Product Owner)
