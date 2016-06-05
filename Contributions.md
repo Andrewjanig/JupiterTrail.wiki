@@ -26,3 +26,4 @@ S.H. (Team Member)
 * Put tasks on Trello
 * Design/Write Android code
 * CrewMember Unit tests
+* Set up Continuous Integration
