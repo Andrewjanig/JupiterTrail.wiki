@@ -1,4 +1,4 @@
-# Instructions - [Experimental Build | Incomplete]
+# Instructions 
 
 1. Install Github on your device.
 2. Clone the repository.
